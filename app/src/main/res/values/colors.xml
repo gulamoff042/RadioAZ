@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ink">#FF071320</color>
+    <color name="ink_surface">#FF0D1B2A</color>
+    <color name="brand_teal">#FF21C7B7</color>
+    <color name="flag_blue">#FF00B5E2</color>
+    <color name="flag_red">#FFE62235</color>
+    <color name="flag_green">#FF00AF66</color>
+</resources>

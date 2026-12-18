@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Radio.TV</string>
+    <string name="widget_description">Radio.TV idarəetməsi</string>
+    <string name="widget_prev">Əvvəlki stansiya</string>
+    <string name="widget_next">Növbəti stansiya</string>
+    <string name="widget_toggle">Oxut / dayandır</string>
+</resources>
+

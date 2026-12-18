@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Backdrop for the adaptive launcher icon. The foreground artwork is full-bleed,
+     so this red only shows through if a launcher zooms or masks the icon. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="rectangle">
+    <solid android:color="#FFD0141A" />
+</shape>
